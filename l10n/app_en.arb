@@ -1,0 +1,80 @@
+{
+  "@@locale": "en",
+  "home": "Home",
+  "projects": "Projects",
+  "editor": "Editor",
+  "trim": "Trim",
+  "preview": "Preview",
+  "next": "Next",
+  "ok": "OK",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "download": "Download",
+  "createProject": "Create Project",
+  "addNewText": "Add new text",
+  "createNewVideo": "Create new\nvideo",
+  "noProjectsYet": "No Projects Yet",
+  "noProjectsMessage": "Create your first video\nto see it appear here",
+  "deleteProject": "Delete Project",
+  "deleteProjectConfirm": "Are you sure you want to delete \"{projectName}\"?",
+  "@deleteProjectConfirm": {
+    "placeholders": {
+      "projectName": {
+        "type": "String"
+      }
+    }
+  },
+  "videoNeedsToBeAtLeast": "Video needs to be at least 1 second",
+  "weAreTrimmingYourVideo": "We are trimming\nyour video...",
+  "errorProcessingVideo": "Error processing video",
+  "extractingWaveforms": "Extracting waveforms...",
+  "importSound": "Import sound",
+  "exportFailed": "Export Failed",
+  "failedToExportVideo": "Failed to export video",
+  "success": "Success",
+  "videoSavedToGallery": "Video saved to gallery!",
+  "error": "Error",
+  "failedToShare": "Failed to share",
+  "failedToShareVideo": "Failed to share video",
+  "permissionDenied": "Permission denied",
+  "failedToSelectVideoFromGallery": "Failed to select video from gallery",
+  "failedToCreateProject": "Failed to create project",
+  "addWatermark": "Add watermark",
+  "speed": "Speed",
+  "weAreCreatingYourVideo": "We are creating\nyour video...",
+  "failedToImportSound": "Failed to import sound file. Please try again.",
+  "projectNotFound": "Project not found",
+  "deleteSound": "Delete sound",
+  "textLabel": "Text",
+  "watermarkLabel": "Watermark",
+  "soundLabel": "Sound",
+  "reportLabel": "Report",
+  "createReport": "Create Report",
+  "addToReport": "Add to report",
+  "reportFrameAdded": "Frame {count} added to report",
+  "@reportFrameAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportFrameCaptureFailed": "Could not capture frame. Try again.",
+  "reportNoFrames": "Add at least one frame before creating the report.",
+  "reportPdfFailed": "Could not create report. Try again.",
+  "creatingReport": "Creating report...",
+  "pauseSoundToAdjustStartPoint": "Pause sound to adjust the start point",
+  "deleteSoundConfirm": "Are you sure you want to delete this sound?",
+  "currentStartPoint": "Current start point: {time}",
+  "@currentStartPoint": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "failedToLoadVideo": "Failed to load video",
+  "textTimingTitle": "Text timing",
+  "textTimingStart": "Start time (mm:ss)",
+  "textTimingEnd": "End time (mm:ss)"
+}
